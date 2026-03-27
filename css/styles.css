@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(240, 234, 234);
+}
+
+.contenedor {
+    height: 100vh;   
+    background-color: blue;
+    display: grid;
+    /*justify-content: center;*/
+ 
+}
+
+.arbol{
+    background-color: rgb(210, 220, 228);
+    width: 350px;
+    height: 350px;
+
+    animation-name: arbol1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes arbol1 {
+    25% {
+        background-color: rgb(165, 42, 155);
+        border-radius: 25%;
+        transform: translate(50vh, 0);
+    }
+    50% {
+        background-color: rgb(70, 216, 13);
+        border-radius: 50%;
+        transform: translate(0, 50vh);
+        opacity: 0.4;
+    }
+    75% {
+        background-color: rgb(165, 56, 42);
+        border-radius: 25%;
+        transform: translate(50vh, 50vh);
+       
+    }
+
+}
